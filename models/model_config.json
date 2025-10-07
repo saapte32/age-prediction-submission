@@ -1,0 +1,32 @@
+{
+  "model_info": {
+    "name": "TinyViT Age Estimator",
+    "version": "1.0",
+    "architecture": "TinyViT-5M + CORAL"
+  },
+  "input": {
+    "name": "input",
+    "shape": [1, 3, 224, 224],
+    "dtype": "float32"
+  },
+  "preprocessing": {
+    "resize": 224,
+    "normalization": {
+      "mean": [0.485, 0.456, 0.406],
+      "std": [0.229, 0.224, 0.225]
+    }
+  },
+  "output": {
+    "name": "logits",
+    "shape": [1, 30],
+    "dtype": "float32"
+  },
+  "parameters": {
+    "min_age": 20,
+    "max_age": 50
+  },
+  "performance": {
+    "mae": 3.24,
+    "accuracy_pm5": 0.847
+  }
+}

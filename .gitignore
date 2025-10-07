@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.Python
+venv/
+env/
+
+# Dataset and Models
+dataset/
+*.zip
+models/*.onnx
+
+# Build
+cpp_deployment/build/
+*.o
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
